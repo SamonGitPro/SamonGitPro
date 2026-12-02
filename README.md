@@ -7,7 +7,7 @@ Won 1st place in the internal rounds for Smart India Hackathon.
 Currently looking for a hands-on AI or data internship during my semester break to build real-world software.
 
 ### What I work with
-* **Languages:** Python, C, C++
+* **Languages:** Python
 * **Focus Areas:** Data Structures, Applied ML, Data Analysis
 
 Based in Navi Mumbai
